@@ -15,7 +15,7 @@ To modify and run CSnake from source, we recommend using [[Eclipse|http://www.ec
 1. Install the prerequisites listed above and [[wxPython|http://www.wxpython.org]] (version **2.8**)
 1. Either:
    * Checkout the CSnake repository using a Git client.
-   * Download the zip file from the source page (Download button) or
+   * Download the zip file from the source page (Download button)
 1. Execute the application from the location where the repository was checkout out in the directory `src` by:
    * typing the following command line:  `python csnGUI.py`
    * double click on the `csnGUI.py` file from the file explorer on Microsoft Windows

@@ -8,3 +8,6 @@ The Context tab resumes your build configuration. For this example, we will supp
 * __Instance__: the instance to build. Press the `Update` button to update the list.
 
 [[images/csnake_tab_context.png]]
+
+
+Back to [[User Guide]].

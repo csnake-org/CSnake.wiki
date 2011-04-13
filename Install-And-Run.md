@@ -9,7 +9,7 @@ In order to run CSnake you will need to have installed:
 # Installer
 CSnake is available as an installer for Windows. You can download the installer from the [[downloads|https://github.com/csnake/csnake/downloads]] page, double click on it and follow the instructions. This will install CSnake on your machine. You can then run it from the start menu.
 
-# From source
+# Run from source
 To modify and run CSnake from source, we recommend using [[Eclipse|http://www.eclipse.org]] with the [[PyDev|http://pydev.org]] and [[EGit|http://www.eclipse.org/egit]] extensions. Eclipse project settings are available from the source root folder.
 
 1. Install the prerequisites listed above and [[wxPython|http://www.wxpython.org]] (version **2.8**)

@@ -1,15 +1,15 @@
 Here is an example _csn*.py_ file for the configuration of a `TemplateLibrary`.
 
 ```python
-import csnCilab
-from csnToolkitOpen import *
+1 import csnCilab
+2 from csnToolkitOpen import *
     
-templateLibrary = csnCilab.CilabModuleProject("TemplateLibrary", "library")
-templateLibrary.AddLibraryModules(["tlFirst"])
-templateLibrary.AddProjects([baseLib])
-templateLibrary.AddTests(["tests/tlFirstTest/*.*"], cxxTest)
-templateLibrary.SetPrecompiledHeader("TemplateLibraryPCH.h")
-templateLibraryApps.AddApplications([ "tlAppFirst" ], _holderName="TemplateLibraryApplications")
+3 templateLibrary = csnCilab.CilabModuleProject("TemplateLibrary", "library")
+4 templateLibrary.AddLibraryModules(["tlFirst"])
+5 templateLibrary.AddProjects([baseLib])
+6 templateLibrary.AddTests(["tests/tlFirstTest/*.*"], cxxTest)
+7 templateLibrary.SetPrecompiledHeader("TemplateLibraryPCH.h")
+8 templateLibraryApps.AddApplications([ "tlAppFirst" ], _holderName="TemplateLibraryApplications")
 ```
 
 1. The first import imports all the necessary from CSnake to create the project.
@@ -24,11 +24,11 @@ templateLibraryApps.AddApplications([ "tlAppFirst" ], _holderName="TemplateLibra
 The `csnToolkitOpen` could contain lines like the following that will allow you to depend on a third party `itk` and a local library called `baseLib`:
 
 ```python
-def itk():
-    return csnCilab.LoadThirdPartyModule('ITK-3.20', 'csnITK').itk
-def baseLib():
-    import cilabModules.BaseLib.csnBaseLib
-    return cilabModules.BaseLib.csnBaseLib.baseLib
+1 def itk():
+2     return csnCilab.LoadThirdPartyModule('ITK-3.20', 'csnITK').itk
+3 def baseLib():
+4    import cilabModules.BaseLib.csnBaseLib
+5    return cilabModules.BaseLib.csnBaseLib.baseLib
 ```
 
 For more information, please refer to the doxygen documentation of the code that can be found in the `doc` folder of the sources or in the compiled version via the Help > Help menu of the [[Menus]].

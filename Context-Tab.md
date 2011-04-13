@@ -6,3 +6,5 @@ The __Context__ resumes your build configuration. For this example, we will supp
 * __Third Party Root Folder__: the root folder for the Third Parties (e.g. `$SourceFolder/thirdParty`)
 * __Third Party Build Folder__: the folder in which the solution for the Third Parties will be created (e.g. `$BuildFolder/thirdparty`)
 * __Instance__: the instance to build. Press the `Update` button to update the list.
+
+[[images/csnake_tab_context.png]]

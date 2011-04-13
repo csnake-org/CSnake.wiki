@@ -1,13 +1,14 @@
 This CSnake user guide relates to CSnake version 2.3.*. 
 
-It explains its interface and how to configure CSnake to build your code. Paths are provided as example and should be adapted to your configuration. Using CSnake under Linux or Windows should be similar. 
+It explains its interface and how to configure CSnake to build your code. Paths are provided as example and should be adapted to your configuration. Using CSnake under Linux or Windows should be similar. We use the term __context__ to define the configuration that CSnake needs in order to launch its different actions (create CMake files, configure third parties...).
 
 ## Interface
-When launched CSnake shows a `Context` main tab, an `Options` tab and `Select Projects` tab. Below this an output windows gives information on the status of CSnake. Action buttons are at the bottom. The context menu contains means of saving/opening a context.
+When launched CSnake shows a `Context` main tab, an `Options` tab and `Select Projects` tab. Below this, an output windows gives information on the status of CSnake. `Action buttons` are at the very bottom. The `Menus` contains means of saving/opening a context.
 
 Here are detailed descriptions of the interface:
 
 * [[Menus]]: the menus of the application,
+* [[Action Buttons]]: the action buttons to, for example, create the CMake files,
 * [[Context Tab]]: the main tab with the project folders and instance settings,
 * [[Option Tab]]: the project options like compiler, build type...
 * [[Select Projects Tab]]: the list of projects to build.

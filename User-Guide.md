@@ -10,7 +10,7 @@ Here are detailed descriptions of the interface:
 * [[Menus]]: the menus of the application,
 * [[Action Buttons]]: the action buttons to, for example, create the CMake files,
 * [[Context Tab]]: the main tab with the project folders and instance settings,
-* [[Option Tab]]: the project options like compiler, build type...
+* [[Options Tab]]: the project options like compiler, build type...
 * [[Select Projects Tab]]: the list of projects to build.
 
 ## How To

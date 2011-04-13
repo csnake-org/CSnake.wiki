@@ -10,3 +10,6 @@ Here is the list of available actions:
  * installs files to the binary folder,
  * builds your project.
 * `Launch IDE`: opens Microsoft Visual Studio and load the created solution. 
+
+---
+Back to [[User Guide]].

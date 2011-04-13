@@ -14,7 +14,7 @@ Here are detailed descriptions of the interface:
 * [[Select Projects Tab]]: the list of projects to build.
 
 ## How To
-Here are a few HowTos showing CSnake in function:
+Here are a few HowTos showing CSnake in action:
 
 * [[How to create your first context]]
 * [[How to build your project from scratch]]

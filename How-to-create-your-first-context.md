@@ -11,4 +11,7 @@ So this is the first time you run CSnake, that's courageous. Lets have a look at
 
 That's it. You are now ready to configure all (see [[How to build all]]) or configure your third parties (see [[How to build third party libraries]]).
 
+---
+Back to [[User Guide]].
+
 

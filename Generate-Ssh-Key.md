@@ -1,5 +1,7 @@
 # Generate SSH key
 
+This page is a complement to the [[working-with-key-passphrases|http://help.github.com/working-with-key-passphrases/]] from the github help.
+
 ## Open-ssh2
 Github uses the Open-ssh2 format. These keys can be generated using the `ssh-keygen` command. On windows, if you have installed Git, you should have a `Git-bash` from which you can run the command. The full command is: `ssh-keygen -t rsa -C "tekkub@gmail.com"`. You can then paste the public part in your Github account settings. The EGit extension of Eclipse also allows you to create a key.
 

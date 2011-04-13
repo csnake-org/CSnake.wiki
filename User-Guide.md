@@ -17,6 +17,6 @@ Here are detailed descriptions of the interface:
 Here are a few HowTos showing CSnake in action:
 
 * [[How to create your first context]]
-* [[How to build your project from scratch]]
+* [[How to build all]]
 * [[How to build third party libraries]]
 * [[How to build only your project]]

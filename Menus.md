@@ -9,3 +9,6 @@ Here is a list of the available menus of CSnake:
 * Help:
  * Help: access the html code documentation,
  * About: opens the about information.
+
+---
+Back to [[User Guide]].

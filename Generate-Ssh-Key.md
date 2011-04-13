@@ -5,3 +5,6 @@ Github uses the Open-ssh2 format. These keys can be generated using the `ssh-key
 
 ## Tortoise Git
 If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you need to convert your Open-ssh2 key to the putty key format. You can do this using the `PuttyGen` software by opening your Open-ssh2 key and then saving it. Load the putty key in the `Pageant` application and you are ready to pull code!
+
+## Eclipse Egit
+The Egit plugin from Eclipse allows you to create and store Open-ssh2 keys.

@@ -19,7 +19,7 @@ Here is an example _csn*.py_ file for the configuration of a `TemplateLibrary`.
 1. `SetPrecompiledHeader` allows you to specify a pre-compiled header file.
 1. `AddApplications` allows you to specify a folder containing applications (files containing a `main`).
 
-The `csnToolkitOpen` could contain lines like the following:
+The `csnToolkitOpen` could contain lines like the following that will allow you to depend on a third party `itk` and a local library called `baseLib`:
 
     def itk():
         return csnCilab.LoadThirdPartyModule('ITK-3.20', 'csnITK').itk

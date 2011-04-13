@@ -1,4 +1,4 @@
-This CSnake user guide relates to CSnake version 2.3.*. 
+This CSnake user guide relates to CSnake version 2.4.3. 
 
 It explains its interface and how to configure CSnake to build your code. Paths are provided as example and should be adapted to your configuration. Using CSnake under Linux or Windows should be similar. We use the term __context__ to define the configuration that CSnake needs in order to launch its different actions (create CMake files, configure third parties...).
 

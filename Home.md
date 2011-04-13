@@ -6,4 +6,5 @@ It was initially developed by the Center for Computational Imaging & Simulation 
 
 ## Help Pages
 * [[Install And Run]]
+* [[User Guide]]
 * [[Generate Ssh Key]]

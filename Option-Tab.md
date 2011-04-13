@@ -1,4 +1,4 @@
-These are options that must be set in the Options tab to configure CSnake.
+These are the available options from the CSnake Options tab:
 
 * __Compiler__: the compiler you want to use
 * __Path to CMake__: the path of the CMake executable

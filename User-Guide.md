@@ -5,11 +5,12 @@ It explains its interface and how to configure CSnake to build your code. Paths 
 ## Interface
 When launched CSnake shows a `Context` main tab, an `Options` tab and `Select Projects` tab. Below this an output windows gives information on the status of CSnake. Action buttons are at the bottom. The context menu contains means of saving/opening a context.
 
-Here are detailed views of the interface:
+Here are detailed descriptions of the interface:
 
-* [[Context Tab]]
-* [[Option Tab]]
-* [[Select Projects Tab]]
+* [[Menus]]: the menus of the application,
+* [[Context Tab]]: the main tab with the project folders and instance settings,
+* [[Option Tab]]: the project options like compiler, build type...
+* [[Select Projects Tab]]: the list of projects to build.
 
 ## How To
 Here are a few HowTos showing CSnake in function:

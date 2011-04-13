@@ -7,6 +7,7 @@ So this is the first time you run CSnake, that's courageous. Lets have a look at
  * the root folder(s): it should be a folder named _src_ inside the downloaded toolkit. If this folder contains a _thirdParty_ folder, CSnake will ask you if you want to use it. It will also prompt you with a folder to put the build of the third parties.
  * the CSnake file: in the form of a _csn*.py_, this is the specific project configuration
  * the instance: one _csn*.py_ can contain multiple instance, choose one from the list.
+* It is advised to now save your context (File menu in the [[Menus]] or CTRL-s). The next time you start CSnake, it will load this same file.
 
 That's it. You are now ready to configure all (see [[How to build all]]) or configure your third parties (see [[How to build third party libraries]]).
 

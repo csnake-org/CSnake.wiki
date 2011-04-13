@@ -9,7 +9,7 @@ Here are detailed views of the interface:
 
 * [[Context Tab]]
 * [[Option Tab]]
-* [[Project Tab]]
+* [[Select Projects Tab]]
 
 ## How To
 Here are a few HowTos showing CSnake in function:

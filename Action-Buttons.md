@@ -12,4 +12,4 @@ Here is the list of available actions:
 * `Launch IDE`: opens Microsoft Visual Studio and load the created solution. 
 
 ---
-Back to [[User Guide]].
+Back to the [[User Guide]].

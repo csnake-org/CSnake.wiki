@@ -10,3 +10,6 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
 
 ## Eclipse Egit
 The Egit plugin from Eclipse allows you to create and store Open-ssh2 keys.
+
+---
+Back to the [[Developer Guide]].

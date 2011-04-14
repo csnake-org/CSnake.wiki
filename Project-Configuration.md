@@ -32,3 +32,6 @@ The `csnToolkitOpen` could contain lines like the following that will allow you 
 ```
 
 For more information, please refer to the doxygen documentation of the code that can be found in the `doc` folder of the sources or in the compiled version via the Help > Help menu of the [[Menus]].
+
+---
+Back to the [[Developer Guide]].

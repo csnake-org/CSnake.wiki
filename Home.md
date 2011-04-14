@@ -8,6 +8,3 @@ It was initially developed by the Center for Computational Imaging & Simulation 
 * [[Install And Run]]: information on how to install, prerequisites and how to run CSnake,
 * [[User Guide]]: user guide of CSnake containing GUI description and HowTos,
 * [[Developer Guide]]: developer guide to create project configurations.
-
-## Extra
-* [[Generate Ssh Key]]: how to generate a SSH key to access the CSnake code.

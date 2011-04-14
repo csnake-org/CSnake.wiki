@@ -31,7 +31,7 @@ If you go to the Pydev view, you should now see the CSnake project.
 # Running things
 
 * We provide at the source root level two *.launch files: CSnake.launch to run CSnake and CSnakeAllTests.launch to run all the tests. Right click on one and select `Run As` to run them,
-* Tests can also be launched individually when either right clicking on one and select `Run As` then `Python unit-test` or press CTRL-F9 when a test is opened
+* Tests can also be launched individually when either right clicking on one and select `Run As` then `Python unit-test` or press CTRL-F9 when a test is opened.
 
 ---
 Back to the [[Developer Guide]].

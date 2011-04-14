@@ -11,4 +11,4 @@ Here is a list of the available menus of CSnake:
  * About: opens the about information.
 
 ---
-Back to [[User Guide]].
+Back to the [[User Guide]].

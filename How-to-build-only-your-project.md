@@ -8,4 +8,4 @@ We suppose that you have already configured and built third parties. If not, see
 [[images/csnake_howto_build-project.png]]
 
 ---
-Back to [[User Guide]].
+Back to the [[User Guide]].

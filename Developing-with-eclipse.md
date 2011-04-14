@@ -8,6 +8,7 @@ We recommend using Eclipse to develop CSnake. Eclipse has plugins for python dev
 * Install the [[EGit|http://www.eclipse.org/egit]] extensions by typing [[http://download.eclipse.org/egit/updates]] in the `Help > Install New Software...` (selecting only `Eclipse EGit` is sufficient),
 * Under the root source folder, you will find a `preferences.epf` file that you can import. These settings allows us to edit files all the same way (spaces instead of tabs for example).
 * Load your python interpreter in the preferences (search for python), the `Auto Config` usually works fine for me,
+
 # Download the code
 
 * First set up your SSH settings by adding your signature file in the preferences (search for SSH2),
@@ -31,3 +32,6 @@ If you go to the Pydev view, you should now see the CSnake project.
 
 * We provide at the source root level two *.launch files: CSnake.launch to run CSnake and CSnakeAllTests.launch to run all the tests. Right click on one and select `Run As` to run them,
 * Tests can also be launched individually when either right clicking on one and select `Run As` then `Python unit-test` or press CTRL-F9 when a test is opened
+
+---
+Back to the [[Developer Guide]].

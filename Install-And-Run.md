@@ -14,8 +14,14 @@ To modify and run CSnake from source, we recommend using [[Eclipse|http://www.ec
 
 1. Install the prerequisites listed above and [[wxPython|http://www.wxpython.org]] (version **2.8**)
 1. Either:
-   * Checkout the CSnake repository using a Git client.
-   * Download the zip file from the source page (Download button)
+   * Checkout the CSnake repository using a Git client,
+   * Download the zip file from the [[downloads|https://github.com/csnake-org/CSnake/downloads]] page.
 1. Execute the application from the location where the repository was checkout out in the directory `src` by:
-   * typing the following command line:  `python csnGUI.py`
-   * double click on the `csnGUI.py` file from the file explorer on Microsoft Windows
+   * typing the following command line:  `python csnGUI.py`,
+   * double click on the `csnGUI.py` file from the file explorer on Microsoft Windows.
+
+# Extra files
+When first run, CSnake will create a `.csnake` folder in the user folder. This folder contains:
+* `options`: CSnake options containing the last opened contexts,
+* `log.txt`: the CSnake log file (its configuration is in `resources/logging.conf`),
+* `errors.txt`: the errors created by external tools like when launching CMake.

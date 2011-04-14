@@ -13,4 +13,4 @@ Beware, this can take some time.
 [[images/csnake_howto_build-all.png]]
 
 ---
-Back to [[User Guide]].
+Back to the [[User Guide]].

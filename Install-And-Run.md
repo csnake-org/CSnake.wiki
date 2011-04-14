@@ -22,6 +22,7 @@ To modify and run CSnake from source, we recommend using [[Eclipse|http://www.ec
 
 # Extra files
 When first run, CSnake will create a `.csnake` folder in the user folder. This folder contains:
+
 * `options`: CSnake options containing the last opened contexts,
 * `log.txt`: the CSnake log file (its configuration is in `resources/logging.conf`),
 * `errors.txt`: the errors created by external tools like when launching CMake.

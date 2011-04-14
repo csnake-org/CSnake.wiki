@@ -10,4 +10,4 @@ These are the available options from the CSnake Options tab:
 [[images/csnake_tab_options.png]]
 
 --- 
-Back to [[User Guide]].
+Back to the [[User Guide]].

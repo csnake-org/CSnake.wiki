@@ -3,4 +3,4 @@ From the Select Projects tab and after having provided a `CSnake File`, you can 
 [[images/csnake_tab_selectprojects.png]]
 
 --- 
-Back to [[User Guide]].
+Back to the [[User Guide]].

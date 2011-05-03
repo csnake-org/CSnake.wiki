@@ -2,7 +2,7 @@
 
 Following the move of CSnake to Git, here comes its new release. It contains improvements like a list of last opened contexts and should fix the hanging progress bar (#12).
 
-It is available from the nas and also from [[downloads|https://github.com/csnake-org/CSnake/downloads]]. More details regarding the changes can be found in the readme.txt file or at [[issues|https://github.com/csnake-org/CSnake/issues?milestone=1&state=closed]].
+It is available from the nas and also from [[downloads|https://github.com/csnake-org/CSnake/downloads]]. Regarding sources, I create the v2_4_3 tag. More details regarding the changes can be found in the readme.txt file or at [[issues|https://github.com/csnake-org/CSnake/issues?milestone=1&state=closed]].
 
 The move of the wiki pages is now complete and are available from [[wiki|https://github.com/csnake-org/CSnake/wiki]].
 

@@ -1,0 +1,17 @@
+## CSnake v2.4.3
+
+Following the move of CSnake to Git, here comes its new release. It contains improvements like a list of last opened contexts and should fix the hanging progress bar (#12).
+
+It is available from the nas and also from [[downloads|https://github.com/csnake-org/CSnake/downloads]]. More details regarding the changes can be found in the readme.txt file or at [[issues|https://github.com/csnake-org/CSnake/issues?milestone=1&state=closed]].
+
+The move of the wiki pages is now complete and are available from [[wiki|https://github.com/csnake-org/CSnake/wiki]].
+
+_Posted by Yves on 03/05/2011._
+
+## CSnake on GitHub
+
+Here comes Git! I’ve just switched CSnake from our SVN repository to a Git one hosted on github: https://github.com/csnake-org/CSnake. This also means that CSnake becomes fully open source. Releases will be available from github, but I’ll also continue to put releases on our local NAS. I’m currently moving the wiki pages from our trac to the wiki of github. I’ll also use their issue system. If you plan on modifying CSnake, please give it a try and tell me if you have any troubles.
+
+For more information on Git, see http://osteele.com/archives/2008/05/my-git-workflow.
+
+_Posted by Yves on 11/04/2011._

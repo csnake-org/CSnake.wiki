@@ -1,4 +1,4 @@
-CSnake can also be run from command line. The entry point is the `csnConsole.py` file in the `src` folder.
+CSnake can also be run from command line, without the GUI. The entry point is the `csnConsole.py` file in the `src` folder.
 
 Running `python csnConsole.py -h` will produce the following output:
 

@@ -24,3 +24,6 @@ The thirdParty directory contains code for third party libraries. Third party co
  * `Sample`
   * `CMakeLists.txt`: original Sample project CMake configuration file,
   * source code: Sample project source code and folders.
+
+---
+Back to the [[Developer Guide]].

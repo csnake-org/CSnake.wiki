@@ -6,7 +6,6 @@ We recommend using Eclipse to develop CSnake. Eclipse has plugins for python dev
 * Install the [[PyDev|http://pydev.org/]] extensions by typing [[http://pydev.org/updates]] in the `Help > Install New Software...` (selecting only `PyDev for Eclipse` is sufficient),
 * Load your python interpreter in the preferences (search for python), the `Auto Config` usually works fine for me,
 * Install the [[EGit|http://www.eclipse.org/egit]] extensions by typing [[http://download.eclipse.org/egit/updates]] in the `Help > Install New Software...` (selecting only `Eclipse EGit` is sufficient),
-* Under the root source folder, you will find a `preferences.epf` file that you can import. These settings allows us to edit files all the same way (spaces instead of tabs for example).
 
 # Download the code
 
@@ -17,7 +16,8 @@ We recommend using Eclipse to develop CSnake. Eclipse has plugins for python dev
 * Choose a branch and click `Next`,
 * Verify the settings and click `Finish`.
 
-You should now see the CSnake tree in the list of repositories.
+You should now see the CSnake tree in the list of repositories. Under the root source folder, you will find a `preferences.epf` file that you can import. These settings allows us to edit files all the same way (spaces instead of tabs for example).
+
 
 # Set up the python project
 

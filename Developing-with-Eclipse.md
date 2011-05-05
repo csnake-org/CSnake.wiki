@@ -10,7 +10,7 @@ We recommend using Eclipse to develop CSnake. Eclipse has plugins for python dev
 # Download the code
 
 * First set up your SSH settings by adding your signature file in the preferences (search for SSH2),
-* Modify the Git `Default Repository folder` in the preferences (search for Git),
+* Modify the Git `Default Repository folder` in the preferences (search for Git) to point to the folder where you want to do the checkout,
 * Under the git view, click on the `Clone a Git Repository and add the clone to this view`,
 * Paste the url given on the github front page, select the `ssh` protocol and click `Next`,
 * Choose a branch and click `Next`,

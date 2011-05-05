@@ -21,3 +21,6 @@ Here are a few HowTos showing CSnake in action:
 * [[How to build third party libraries]],
 * [[How to build only your project]],
 * [[How to run from command line]].
+
+## Errors
+This page lists the [[Common Errors]] that could, _maybe_, _in very few cases_ happen...

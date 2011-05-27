@@ -1,6 +1,6 @@
 ## Some ideas to improve CSNake
 
- * Integrate the StartNewModule tool in CSnake (this tools helps configure folders and default files
+ * Integrate the StartNewModule tool in CSnake (this tools helps configure folders and default files for typical library/GIMIAS plugin developement),
  * Use the "Overwrite source files" check box of wxGlade by default in the StartNewModule and add a example in the documentation on how to configure de ID used by wxGlade. 
  * Improve the documentation of when to press the "Configure third parties" (in the case of people integrating new third parties and the errors it can give).
  * When doing a "Install files to build folder" could only copy the files that have a modification data different from the destination ones.

@@ -1,4 +1,4 @@
-## Some ideas to improve CSNake
+## Some ideas to improve CSnake
 
  * Integrate the StartNewModule tool in CSnake (this tools helps configure folders and default files for typical library/GIMIAS plugin developement),
  * Use the "Overwrite source files" check box of wxGlade by default in the StartNewModule and add a example in the documentation on how to configure de ID used by wxGlade. 

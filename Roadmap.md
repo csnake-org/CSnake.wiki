@@ -6,4 +6,4 @@
 
 ## Implemented ideas
 
- * When doing a "Install files to build folder" could only copy the files that have a modification data different from the destination ones -> #20
+ * When doing a "Install files to build folder" could only copy the files that have a modification data different from the destination ones -> [[#20|https://github.com/csnake-org/CSnake/issues/20]]

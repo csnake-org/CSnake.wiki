@@ -21,6 +21,8 @@ A first example is given by examples/MyLibrary/csnMyLibrary.py
 	myLibrary.AddSources(["src/MyLibrary.cpp", "src/MyLibrary.h"])
 	myLibrary.AddIncludeFolders(["src"])
 
+### Using relative paths in CSnake files
+
 Relative paths such as *src/MyLibrary.cpp* are assumed to be relative to the folder that holds the CSnake file. Note that CSnake understands wildcards, so it's possible to write
 
 	myLibrary.AddSources(["src/*.cpp", "src/*.h"])

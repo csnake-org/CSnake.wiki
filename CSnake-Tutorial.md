@@ -33,7 +33,7 @@ Relative paths such as *src/MyLibrary.cpp* are assumed to be relative to the fol
 
 ### Using CSnakeGUI or CSnakeConsole
 
-Normally, the next step is to load the CSnake file into the CSnakeGUI, choose the output folder and compiler that you will use, and press a button to obtain a solution that you can build with your compiler. Or, you could use the CSnakeConsole tool. These tools will be explained in new tutorials that will be added soon. However, to explain CSnake (which is the purpose of this tutorial), we will show you how to do all steps directly in Python. This understanding will be useful when working with CSnakeGUI too.
+Normally, the next step is to load the CSnake file into the CSnakeGUI, choose the output folder and compiler that you will use, and press a button to obtain a solution that you can build with your compiler. Or, you could use the CSnakeConsole tool. These tools will be explained in new tutorials that will be added soon. However, to explain CSnake (which is the purpose of this tutorial), it is necessary to show these steps directly in Python. This understanding will be useful when working with CSnakeGUI too.
 
 ### Using Python
 

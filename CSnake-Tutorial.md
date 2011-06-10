@@ -17,6 +17,7 @@ A first example is given by examples/MyLibrary/csnMyLibrary.py
 
 	# examples/MyLibrary/csnMyLibrary.py
 	import csnBuild
+
 	myLibrary = csnProject.Library("MyLibrary")
 	myLibrary.AddSources(["src/MyLibrary.cpp", "src/MyLibrary.h"])
 	myLibrary.AddIncludeFolders(["src"])

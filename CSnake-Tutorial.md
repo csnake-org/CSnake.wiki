@@ -80,9 +80,10 @@ The following example shows a CSnake project that depends on MyLibrary
 	myExecutable.AddSources(["src/*.cpp"])
 	myExecutable.AddProjects([myLibrary])
 
-To build MyExecutable, we can use the examples/MyExecutable/generateMyExecutable.py script, which is similar to generateMyLibrary.py. However, we need to expand the PYTHONPATH so that csnMyLibrary will be found. Clearly, this does not scale well, and we need something better, but for the moment, we continue like this
+Below we show the commands to build MyExecutable using the generateMyExecutable.py script (which is similar to generateMyLibrary.py). Note that we need to expand the PYTHONPATH so that csnMyLibrary will be found. Clearly, this does not scale well, and we will present a better way later, but for the moment, we will continue like this:
 
     set PYTHONPATH=D:\CSnake\src;D:\CSnake\examples\MyLibrary
     cd D:\CSnake\examples\MyExecutable
     python generateMyExecutable.py
 
+The build folder (*examples\MyExecutable\build*) now contains the CMake files for MyLibrary and MyExecutable. In the next section we will examine the build folder in greater detail, and actually build the MyExecutable project.

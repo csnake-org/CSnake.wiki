@@ -29,11 +29,13 @@ Relative paths such as *src/MyLibrary.cpp* are assumed to be relative to the fol
 	myLibrary.AddSources(["src/*.cpp", "src/*.h"])
 	myLibrary.AddIncludeFolders(["src/*/include"])
 
-## Generating CMake files using CSnakeGUI or CSnakeConsole
+## Generating CMake files 
+
+### Using CSnakeGUI or CSnakeConsole
 
 Normally, the next step is to load the CSnake file into the CSnakeGUI, choose the output folder and compiler that you will use, and press a button to obtain a solution that you can build with your compiler. Or, you could use the CSnakeConsole tool. These tools will be explained in new tutorials that will be added soon. However, to explain CSnake (which is the purpose of this tutorial), we will show you how to do all steps directly in Python. This understanding will be useful when working with CSnakeGUI too.
 
-## Generating CMake files using Python
+### Using Python
 
 The following script will produce the CMake files for building the MyLibrary example (again, you would normally use CSnakeGUI or CSnakeConsole instead of this script)
 

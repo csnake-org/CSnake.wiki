@@ -60,4 +60,4 @@ This script sets up a so-called Context, calls the myLibrary function, and passe
 
 Next, the script instantiates a Generator. The Generator will collect all necessary information for your CSnake project and use it to produce CMake files. For example, if you have added sources to your project using `myLibrary.AddSources(["src/*.cpp"])`, then the Generator will search the disk to find these .cpp files. When we pass the myLibrary project to the Generator, it will produce CMake files in the *./build* folder that was specified in the globalCurrentContext.
 
-Note that the context must be created before calling `import csnMyLibrary`. For this reason, we place the import statement within the myLibrary function, and we call this function *after* we have created the context.
+__Note__: the csnProject.globalCurrentContext variable must be set before calling `import csnMyLibrary`. For this reason, we place the import statement within the myLibrary function, and we call this function *after* we have created the context.

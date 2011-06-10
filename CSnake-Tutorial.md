@@ -59,8 +59,4 @@ The following script will produce the CMake files for building the MyLibrary exa
 This script sets up a so-called Context, calls the myLibrary function, and passes the result of this function to a Generator. 
 
 
-Note that the context must be created before calling
-
-		import csnMyLibrary
-
-For this reason, we place the import statement within the myLibrary function, and we call this function *after* we have created the context.
+Note that the context must be created before calling `import csnMyLibrary`. For this reason, we place the import statement within the myLibrary function, and we call this function *after* we have created the context.

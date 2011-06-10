@@ -1,4 +1,4 @@
-# CSnake User Guide
+# CSnake tutorial
 
 ## Purpose
 

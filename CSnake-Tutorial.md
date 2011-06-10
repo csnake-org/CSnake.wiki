@@ -56,15 +56,15 @@ The following script will produce the CMake files for building the MyLibrary exa
 	generator = csnGenerator.Generator()
 	generator.Generate(myLibrary())
 
-__Note__: Before trying to run this script on the command line, set the PYTHONPATH variable such that it includes the CSnake *src* folder, for example:
+To run this script on the command line, use these commands (change the path to CSnake according to your local installation):
 
     set PYTHONPATH=D:\CSnake\src
     cd D:\CSnake\examples\MyLibrary
     python generateMyLibrary.py
 
-This script sets up a so-called __Context__, calls the myLibrary function, and passes the result of this function to a __Generator__. Contexts contain the *computer specific* settings that you want CSnake to use. On different computers, you may use a different output folder and a different compiler. Also, the paths that CSnake uses (notably to cmake and to python) will vary on different computers. All this information is stored in a Context. 
+This script sets up a so-called __Context__, calls the myLibrary function, and passes the result of this function to a __Generator__. A Context contains the *computer specific* settings that you want CSnake to use. On different computers, you may use a different output folder and a different compiler. Also, the paths that CSnake uses (notably to cmake and to python) will vary on different computers. All this information is stored in a Context. 
 
-The __Generator__ collects all necessary information for your CSnake project and uses it to produce CMake files. For example, if you have added sources to your project using `myLibrary.AddSources(["src/*.cpp"])`, then the Generator will search the disk to find these .cpp files. When we pass the myLibrary project to the Generator, it will produce CMake files in the *./build* folder that was specified in the globalCurrentContext. 
+A __Generator__ collects all necessary information for your CSnake project and uses it to produce CMake files. For example, if you have added sources to your project using `myLibrary.AddSources(["src/*.cpp"])`, then the Generator will search the disk to find these .cpp files. When we pass the myLibrary project to the Generator, it will produce CMake files in the *./build* folder that was specified in the globalCurrentContext. 
 
 __Note__: the csnProject.globalCurrentContext variable must be set before calling `import csnMyLibrary`. For this reason, we place the import statement within the myLibrary function, and we call this function *after* we have created the context.
 
@@ -80,7 +80,7 @@ The following example shows a CSnake project that depends on MyLibrary
 	myExecutable.AddSources(["src/*.cpp"])
 	myExecutable.AddProjects([myLibrary])
 
-Below we show the commands to build MyExecutable using the generateMyExecutable.py script (which is similar to generateMyLibrary.py). Note that we need to expand the PYTHONPATH so that csnMyLibrary will be found. Clearly, this does not scale well, and we will present a better way later, but for the moment, we will continue like this:
+Below we show the commands to generate MyExecutable using the generateMyExecutable.py script (which is similar to generateMyLibrary.py). Note that we need to expand the PYTHONPATH so that csnMyLibrary will be found. Clearly, this does not scale well, and we will present a better way later, but for the moment, we will continue like this:
 
     set PYTHONPATH=D:\CSnake\src;D:\CSnake\examples\MyLibrary
     cd D:\CSnake\examples\MyExecutable

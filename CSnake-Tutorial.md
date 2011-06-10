@@ -48,11 +48,11 @@ The following script will produce the CMake files for building the MyLibrary exa
 		import csnMyLibrary
 		return csnMyLibrary.myLibrary
 
-	# set up the context
+	# Set up the context. CSnake will create a 'build' folder in the current working directory.
 	csnProject.globalCurrentContext = csnContext.Context()
 	csnProject.globalCurrentContext.buildFolder = './build'
 
-	# generate myLibrary
+	# Generate myLibrary
 	generator = csnGenerator.Generator()
 	generator.Generate(myLibrary())
 

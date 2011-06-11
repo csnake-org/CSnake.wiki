@@ -101,7 +101,7 @@ CSnake puts library and executable build files in separate subfolders. In our ex
 
     cd D:\CSnake\examples\MyExecutable\build\executables\MyExecutable
     REM some possible compilers: "Visual Studio 7 .NET 2003", "Visual Studio 8 2005", 
-    REN "Visual Studio 9 2008", "KDevelop3", "Unix Makefiles", "Eclipse CDT4 - Unix Makefiles"
+    REM "Visual Studio 9 2008", "KDevelop3", "Unix Makefiles", "Eclipse CDT4 - Unix Makefiles"
     cmake -G "Visual Studio 10"
 
 Now let's take a look at the build/executables/MyExecutable folder. It contains the following files:

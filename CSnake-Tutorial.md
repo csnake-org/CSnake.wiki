@@ -92,6 +92,7 @@ The build folder (*examples\MyExecutable\build*) now contains the CMake files fo
 ## The build folder
 
 The build folder is where:
+
 - CSnake writes its output CMake files.
 - CMake writes the solution files that you can build with your compiler
 - the compiler will create obj files and binary files (dlls, libs, executables)
@@ -102,6 +103,7 @@ CSnake creates a subfolder build/library for buiding library projects, and build
     cmake -G "Visual Studio 10"
 
 Now let's take a look at the build/executables/MyExecutable folder. It contains the following files:
+
 - *projectStructure.xml*, showing the target project and its related projects in a dependency tree,
 - *projectData.json*, showing all the information that CSnake collected for the target project and it's dependency projects,
 - *UseMyExecutable.cmake* and *MyExecutableConfig.cmake*. These files follow a CMake standard about how a CMake projects makes itself available to other projects (see the CMake documentation).

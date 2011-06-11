@@ -111,3 +111,33 @@ Now let's take a look at the build/executables/MyExecutable folder. It contains 
 - *UseMyExecutable.cmake* and *MyExecutableConfig.cmake*. These files follow a CMake standard about how a CMake project makes itself available to other projects (see the CMake documentation).
 - *MyExecutable.sln*, the solution file for Visual Studio
 
+## Root folders
+
+The CSnake file that we have created for MyExecutable looks nice and compact, but it leaves one problem unaddressed: how will Python solve the call to `from csnMyLibrary import myLibrary`? We have "solved" this problem by adding a so-called __Root Folder__ to the PYTHONPATH. A Root Folder is a folder that CSnake uses to find CSnake files. If we add more projects to our solution, we could add more Root Folders, but there is a better option, which is shown below:
+
+	# CSnake/examples/csnExamples.py
+	def myLibrary():
+		from MyLibrary.csnMyLibrary import myLibrary
+		return myLibrary
+
+	def myExecutable():
+		from MyExecutable.csnMyExecutable import myExecutable
+		return myExecutable
+
+This python file serves as a directory of all CSnake projects that are available in the CSnake/examples folder. We can use this python file in csnMyExecutable (note that the line that imports csnExamples is the only change in csnMyExecutable.py):
+
+	# examples/MyExecutable/csnMyExecutable.py
+	import csnProject
+	from csnExamples import *
+
+	myExecutable = csnProject.Executable("MyExecutable")
+	myExecutable.AddSources(["src/*.cpp"])
+	myExecutable.AddProjects([myLibrary])
+
+The commands to generate MyExecutable now are:
+
+    set PYTHONPATH=D:\CSnake\src;D:\CSnake\examples
+    cd D:\CSnake\examples\MyExecutable
+    python generateMyExecutable.py
+
+So far, we have only changed the import statement and the Root Folder. However, by using this approach, we can add more projects to csnExamples.py without needing more Root Folders. Note that the call to `myExecutable.AddProjects([myLibrary])` now passes the csnExamples.myLibrary *function* instead of the csnMyLibrary.myLibrary *instance*. This works because CSnake allows you to substitute a csnProject with a function that returns a csnProject.

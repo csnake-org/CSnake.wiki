@@ -97,11 +97,12 @@ The build folder is where:
 - CMake writes the solution files that you can build with your compiler
 - the compiler will create obj files and binary files (dlls, libs, executables)
 
-CSnake creates a subfolder build/library for buiding library projects, and build/executable for building executables. In the build folder created in the previous section you will find build/library/MyLibrary and build/executable/MyExecutable. The following commands create a compiler solution
+CSnake puts library and executable build files in separate subfolders. In our example, we have *build/library/MyLibrary* and *build/executable/MyExecutable*. The following commands create a compiler solution for MyExecutable
 
     cd D:\CSnake\examples\MyExecutable\build\executables\MyExecutable
     cmake -G "Visual Studio 10"
 
+You should put the compiler of your choice in the call to cmake. Common values are: "Visual Studio 7 .NET 2003", "Visual Studio 8 2005", "Visual Studio 9 2008", "KDevelop3", "Unix Makefiles", "Eclipse CDT4 - Unix Makefiles".
 Now let's take a look at the build/executables/MyExecutable folder. It contains the following files:
 
 - *projectStructure.xml*, showing the target project and its related projects in a dependency tree,

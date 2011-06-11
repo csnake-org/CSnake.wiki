@@ -9,7 +9,7 @@ CSnake is a cross-platform C++ make tool, that leverages the power of CMake and 
 - CSnake runs the CMake tool to produce a compiler project file (for example, a Visual Studio solution)
 - you open this compiler project file in your IDE and build it
 
-This tutorial will take you through the steps. It uses examples that can be found in the *examples* folder.
+This tutorial will take you through the steps. It uses examples that can be found in the *CSnake/examples* folder.
 
 ## A simple CSnake file example
 
@@ -40,6 +40,7 @@ Normally, the next step is to load the CSnake file into the CSnakeGUI, choose th
 The following script will produce the CMake files for building the MyLibrary example (again, you would normally use CSnakeGUI or CSnakeConsole instead of this script).
 
 	# examples/MyLibrary/generateMyLibrary.py
+        import os
 	import csnContext
 	import csnProject
 	import csnGenerator
@@ -48,9 +49,9 @@ The following script will produce the CMake files for building the MyLibrary exa
 		import csnMyLibrary
 		return csnMyLibrary.myLibrary
 
-	# Set up the context. CSnake will create a 'build' folder in the current working directory.
+	# Set up the context. CSnake will set the 'build' folder relative to the current working directory.
 	csnProject.globalCurrentContext = csnContext.Context()
-	csnProject.globalCurrentContext.buildFolder = './build'
+	csnProject.globalCurrentContext.buildFolder = os.path.abspath('./build')
 
 	# Generate myLibrary
 	generator = csnGenerator.Generator()
@@ -87,3 +88,17 @@ Below we show the commands to generate MyExecutable using the generateMyExecutab
     python generateMyExecutable.py
 
 The build folder (*examples\MyExecutable\build*) now contains the CMake files for MyLibrary and MyExecutable. In the next section we will examine the build folder in greater detail, and actually build the MyExecutable project.
+
+## The build folder
+
+The build folder is where:
+- CSnake writes its output CMake files.
+- CMake writes the solution files that you can build with your compiler
+- the compiler will create obj files and binary files (dlls, libs, executables)
+
+CSnake creates a subfolder build/library for buiding library projects, and build/executable for building executables. In the build folder created in the previous section you will find build/library/MyLibrary and build/executable/MyExecutable. The target project's build folder (MyExecutable) contains the files *projectStructure.xml* (showing the target project and its related projects in a dependency tree) and *projectData.json* (showing all the information that CSnake collected for the target project and it's dependency projects).
+
+The following commands create a compiler solution
+
+    cd D:\CSnake\examples\MyExecutable\build
+    cmake 

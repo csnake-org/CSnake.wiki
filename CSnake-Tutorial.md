@@ -141,3 +141,11 @@ The commands to generate MyExecutable now are:
     python generateMyExecutable.py
 
 By using this approach, we can add more projects to csnExamples.py without needing more Root Folders. Note that the call to `myExecutable.AddProjects([myLibrary])` now passes the csnExamples.myLibrary *function* instead of the csnMyLibrary.myLibrary *instance*. This works because CSnake allows you to substitute a csnProject with a function that returns a csnProject.
+
+## Further reading
+
+[[Third-Party-Folders]] - Explains how to integrate third party libraries and their CMake files
+[[Adding-Tests]] - How to configure test projects
+[[CSnake-GUI]] - Configuring your CSnake files in the graphical user interface
+[[CSnake-Console]] - Configuring your CSnake files on the command line
+

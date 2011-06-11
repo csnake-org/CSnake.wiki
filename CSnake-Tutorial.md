@@ -51,7 +51,7 @@ The following script will produce the CMake files for building the MyLibrary exa
 
 	# Set up the context. CSnake will set the 'build' folder relative to the current working directory.
 	csnProject.globalCurrentContext = csnContext.Context()
-	csnProject.globalCurrentContext.buildFolder = os.path.abspath('./build')
+	csnProject.globalCurrentContext.buildFolder = os.path.abspath('./build').replace('\\', '/')
 
 	# Generate myLibrary
 	generator = csnGenerator.Generator()
@@ -96,9 +96,14 @@ The build folder is where:
 - CMake writes the solution files that you can build with your compiler
 - the compiler will create obj files and binary files (dlls, libs, executables)
 
-CSnake creates a subfolder build/library for buiding library projects, and build/executable for building executables. In the build folder created in the previous section you will find build/library/MyLibrary and build/executable/MyExecutable. The target project's build folder (MyExecutable) contains the files *projectStructure.xml* (showing the target project and its related projects in a dependency tree) and *projectData.json* (showing all the information that CSnake collected for the target project and it's dependency projects).
+CSnake creates a subfolder build/library for buiding library projects, and build/executable for building executables. In the build folder created in the previous section you will find build/library/MyLibrary and build/executable/MyExecutable. The following commands create a compiler solution
 
-The following commands create a compiler solution
+    cd D:\CSnake\examples\MyExecutable\build\executables\MyExecutable
+    cmake -G "Visual Studio 10"
 
-    cd D:\CSnake\examples\MyExecutable\build
-    cmake 
+Now let's take a look at the build/executables/MyExecutable folder. It contains the following files:
+- *projectStructure.xml*, showing the target project and its related projects in a dependency tree,
+- *projectData.json*, showing all the information that CSnake collected for the target project and it's dependency projects,
+- *UseMyExecutable.cmake* and *MyExecutableConfig.cmake*. These files follow a CMake standard about how a CMake projects makes itself available to other projects (see the CMake documentation).
+- *MyExecutable.sln*, the solution file for Visual Studio
+

@@ -107,6 +107,6 @@ Now let's take a look at the build/executables/MyExecutable folder. It contains 
 
 - *projectStructure.xml*, showing the target project and its related projects in a dependency tree,
 - *projectData.json*, showing all the information that CSnake collected for the target project and it's dependency projects,
-- *UseMyExecutable.cmake* and *MyExecutableConfig.cmake*. These files follow a CMake standard about how a CMake projects makes itself available to other projects (see the CMake documentation).
+- *UseMyExecutable.cmake* and *MyExecutableConfig.cmake*. These files follow a CMake standard about how a CMake project makes itself available to other projects (see the CMake documentation).
 - *MyExecutable.sln*, the solution file for Visual Studio
 

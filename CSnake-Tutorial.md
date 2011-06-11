@@ -99,9 +99,9 @@ The build folder is where:
 
 CSnake puts library and executable build files in separate subfolders. In our example, we have *build/library/MyLibrary* and *build/executable/MyExecutable*. The following commands create a compiler solution for MyExecutable:
 
-    cd D:\CSnake\examples\MyExecutable\build\executables\MyExecutable
     REM some possible compilers: "Visual Studio 7 .NET 2003", "Visual Studio 8 2005", 
     REM "Visual Studio 9 2008", "KDevelop3", "Unix Makefiles", "Eclipse CDT4 - Unix Makefiles"
+    cd D:\CSnake\examples\MyExecutable\build\executables\MyExecutable
     cmake -G "Visual Studio 10"
 
 Now let's take a look at the build/executables/MyExecutable folder. It contains the following files:

@@ -107,7 +107,7 @@ CSnake puts library and executable build files in separate subfolders. In our ex
 Now let's take a look at the build/executables/MyExecutable folder. It contains the following files:
 
 - *projectStructure.xml*, showing the target project and its related projects in a dependency tree,
-- *projectData.json*, showing all the information that CSnake collected for the target project and it's dependency projects,
+- *projectData.json*, showing all the information that CSnake collected for the target project and its dependency projects,
 - *UseMyExecutable.cmake* and *MyExecutableConfig.cmake*. These files follow a CMake standard about how a CMake project makes itself available to other projects (see the CMake documentation).
 - *MyExecutable.sln*, the solution file for Visual Studio
 

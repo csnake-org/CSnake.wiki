@@ -9,11 +9,11 @@ CSnake is a cross-platform C++ make tool, that leverages the power of CMake and 
 - CSnake runs the CMake tool to produce a compiler project file (for example, a Visual Studio solution)
 - you open this compiler project file in your IDE and build it
 
-This tutorial will take you through the steps. It uses examples that can be found in the *CSnake/examples* folder.
+This tutorial will take you through the steps. It uses examples that can be found in the *CSnake/examples* folder (each example starts with a comment that helps you to locate the file).
 
 ## A simple CSnake file example
 
-A first example is given by examples/MyLibrary/csnMyLibrary.py
+A first example is given by the CSnake file for the MyLibrary project
 
 	# examples/MyLibrary/csnMyLibrary.py
 	import csnBuild
@@ -21,6 +21,8 @@ A first example is given by examples/MyLibrary/csnMyLibrary.py
 	myLibrary = csnProject.Library("MyLibrary")
 	myLibrary.AddSources(["src/MyLibrary.cpp", "src/MyLibrary.h"])
 	myLibrary.AddIncludeFolders(["src"])
+
+The code in this example speaks for itself. __Note that CSnake requires you to only use forward slashes in paths__. In the next section, we will see how to generate CMake files out of this CSnake file.
 
 ### Using relative paths in CSnake files
 
@@ -33,14 +35,14 @@ Relative paths such as *src/MyLibrary.cpp* are assumed to be relative to the fol
 
 ### Using CSnakeGUI or CSnakeConsole
 
-Normally, the next step is to load the CSnake file into the CSnakeGUI, choose the output folder and compiler that you will use, and press a button to obtain a solution that you can build with your compiler. Or, you could use the CSnakeConsole tool. These tools will be explained in new tutorials that will be added soon. However, to explain CSnake (which is the purpose of this tutorial), it is necessary to show these steps directly in Python. This understanding will be useful when working with CSnakeGUI too.
+Normally, the next step is to load the CSnake file into the CSnakeGUI, choose the output folder and compiler that you will use, and press a button to obtain a solution that you can build with your compiler. Or, you could use the CSnakeConsole tool. These tools will be explained in new tutorials that will be added soon. However, to explain CSnake it is necessary to show these steps directly in Python. This understanding will be useful when working with CSnakeGUI too.
 
 ### Using Python
 
 The following script will produce the CMake files for building the MyLibrary example (again, you would normally use CSnakeGUI or CSnakeConsole instead of this script).
 
 	# examples/MyLibrary/generateMyLibrary.py
-        import os
+	import os
 	import csnContext
 	import csnProject
 	import csnGenerator
@@ -49,7 +51,7 @@ The following script will produce the CMake files for building the MyLibrary exa
 		import csnMyLibrary
 		return csnMyLibrary.myLibrary
 
-	# Set up the context. CSnake will set the 'build' folder relative to the current working directory.
+	# Set up the context, using a build folder relative to the current working directory.
 	csnProject.globalCurrentContext = csnContext.Context()
 	csnProject.globalCurrentContext.buildFolder = os.path.abspath('./build').replace('\\', '/')
 
@@ -65,9 +67,9 @@ To run this script on the command line, use these commands (change the path to C
 
 This script sets up a so-called __Context__, calls the myLibrary function, and passes the result of this function to a __Generator__. A Context contains the *computer specific* settings that you want CSnake to use. On different computers, you may use a different output folder and a different compiler. Also, the paths that CSnake uses (notably to cmake and to python) will vary on different computers. All this information is stored in a Context. 
 
-A __Generator__ collects all necessary information for your CSnake project and uses it to produce CMake files. For example, if you have added sources to your project using `myLibrary.AddSources(["src/*.cpp"])`, then the Generator will search the disk to find these .cpp files. When we pass the myLibrary project to the Generator, it will produce CMake files in the *./build* folder that was specified in the globalCurrentContext. 
+A __Generator__ collects all necessary information for your CSnake project and uses it to produce CMake files. For example, if you have added sources to your project using `myLibrary.AddSources(["src/*.cpp"])`, then the Generator will search the disk to find these .cpp files. When we pass the myLibrary project to the Generator, it will produce CMake files in the build folder that we specified in our Context. 
 
-__Note__: the csnProject.globalCurrentContext variable must be set before calling `import csnMyLibrary`. For this reason, we place the import statement within the myLibrary function, and we call this function *after* we have created the context.
+__Note__: the csnProject.globalCurrentContext variable must be set before calling `import csnMyLibrary`. For this reason, we place the import statement within the myLibrary function, and we call this function *after* we have created the Context.
 
 ## Using MyLibrary in another CSnake project
 
@@ -97,7 +99,7 @@ The build folder is where:
 - CMake writes the solution files that you can build with your compiler
 - the compiler will create obj files and binary files (dlls, libs, executables)
 
-CSnake puts library and executable build files in separate subfolders. In our example, we have *build/library/MyLibrary* and *build/executable/MyExecutable*. The following commands create a compiler solution for MyExecutable:
+CSnake puts library and executable files in separate subfolders of the build folder. In our example, we have *build/library/MyLibrary* and *build/executable/MyExecutable*. The following commands create a compiler solution for MyExecutable:
 
     REM some possible compilers: "Visual Studio 7 .NET 2003", "Visual Studio 8 2005", 
     REM "Visual Studio 9 2008", "KDevelop3", "Unix Makefiles", "Eclipse CDT4 - Unix Makefiles"
@@ -140,7 +142,11 @@ The commands to generate MyExecutable now are:
     cd D:\CSnake\examples\MyExecutable
     python generateMyExecutable.py
 
-By using this approach, we can add more projects to csnExamples.py without needing more Root Folders. Note that the call to `myExecutable.AddProjects([myLibrary])` now passes the csnExamples.myLibrary *function* instead of the csnMyLibrary.myLibrary *instance*. This works because CSnake allows you to substitute a csnProject with a function that returns a csnProject.
+In this approach, we only need the Root Folder *D:\CSnake\examples*; we can add more projects to csnExamples.py without needing more Root Folders. Note that the call to `myExecutable.AddProjects([myLibrary])` now passes the csnExamples.myLibrary *function* instead of the csnMyLibrary.myLibrary *instance*. This works because CSnake allows you to substitute a csnProject with a function that returns a csnProject.
+
+### Root Folder marker files
+
+CSnake allows you to place special marker files into your source tree, such as *rootFolders.cnake* and *thirdPartyRootFolder.csnake*. By adding these marker files, you help other CSnake users to set up their Root Folders correctly for configuring your source code. This is explained in the [[ Marker Files ]] section.
 
 ## Further reading
 
@@ -148,4 +154,3 @@ By using this approach, we can add more projects to csnExamples.py without needi
 - [[Adding-Tests]] - How to configure test projects
 - [[CSnake-GUI]] - Configuring your CSnake files in the graphical user interface
 - [[CSnake-Console]] - Configuring your CSnake files on the command line
-

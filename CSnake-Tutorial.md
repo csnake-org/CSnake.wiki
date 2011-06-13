@@ -35,7 +35,13 @@ Relative paths such as *src/MyLibrary.cpp* are assumed to be relative to the fol
 
 ### Using CSnakeGUI or CSnakeConsole
 
-Normally, the next step is to load the CSnake file into the CSnakeGUI, choose the output folder and compiler that you will use, and press a button to obtain a solution that you can build with your compiler. Or, you could use the CSnakeConsole tool. These tools will be explained in new tutorials that will be added soon. However, to explain CSnake it is necessary to show these steps directly in Python. This understanding will be useful when working with CSnakeGUI too.
+When using CSnakeGUI, the next steps are:
+
+1. open CSnakeGUI and load the CSnake file
+2. choose the Root Folders (explained below), the Build Folder, and the compiler that you will use, 
+3. press a button to a solution that you can build with your compiler.
+
+The result of step 2 is saved in a so-called Context File, for future usage. Once you have a Context File, you can use it in CSnakeConsole to configure your source code. Both these tools will be explained in new tutorials that will be added soon. However, to explain CSnake it is necessary to show these steps directly in Python. This understanding will be useful when working with CSnakeGUI too.
 
 ### Using Python
 
@@ -143,6 +149,10 @@ The commands to generate MyExecutable now are:
     python generateMyExecutable.py
 
 In this approach, we only need the Root Folder *D:\CSnake\examples*; we can add more projects to csnExamples.py without needing more Root Folders. Note that the call to `myExecutable.AddProjects([myLibrary])` now passes the csnExamples.myLibrary *function* instead of the csnMyLibrary.myLibrary *instance*. This works because CSnake allows you to substitute a Project instance with a function that returns a Project.
+
+### Root Folders inside the Context
+
+In the above example, we have added the Root Folder *D:\CSnake\examples* to the PYTHONPATH. However, the normal way of working with Root Folders is to add them to the Context. When you create a Context File with CSnakeGUI, you will see that it contains all specified Root Folders. CSnakeGUI (and CSnakeConsole) automatically add all Root Folders in the Context to the Python search path.
 
 ### Root Folder marker files
 

@@ -22,7 +22,7 @@ A first example is given by the CSnake file for the MyLibrary project
 	myLibrary.AddSources(["src/MyLibrary.cpp", "src/MyLibrary.h"])
 	myLibrary.AddIncludeFolders(["src"])
 
-The code in this example speaks for itself. For more information about creating a CSnake project go to the [[CSnake-Project]] page. __Note that CSnake requires you to only use forward slashes in paths__. In the next section, we will see how to generate CMake files out of this CSnake file.
+The code in this example speaks for itself. For more information about creating a project go to the [[CSnake-Project]] page. __Note that CSnake requires you to only use forward slashes in paths__. In the next section, we will see how to generate CMake files out of this CSnake file.
 
 ### Using relative paths in CSnake files
 

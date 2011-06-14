@@ -26,3 +26,6 @@ When first run, CSnake will create a `.csnake` folder in the user folder. This f
 * `options`: CSnake options containing the last opened contexts,
 * `log.txt`: the CSnake log file (its configuration is in `resources/logging.conf`),
 * `errors.txt`: the errors created by external tools like when launching CMake.
+
+# Note
+wxPython blocks us using a version of python superior to 2.7 and does not seem to anticipate the update for now (see http://wiki.wxpython.org/TentativeRoadmap).

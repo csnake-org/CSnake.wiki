@@ -67,6 +67,7 @@ The following script will produce the CMake files for building the MyLibrary exa
 
 To run this script on the command line, use these commands (change the path to CSnake according to your local installation):
 
+    REM On linux, use the 'export' command instead of the 'set' command
     set PYTHONPATH=D:\CSnake\src
     cd D:\CSnake\examples\MyLibrary
     python generateMyLibrary.py

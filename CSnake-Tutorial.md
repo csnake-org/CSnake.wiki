@@ -109,7 +109,7 @@ On Linux this would be
 
 The build folder (*examples\MyExecutable\build*) now contains the CMake files for MyLibrary and MyExecutable. In the next section we will examine the build folder in greater detail, and actually build the MyExecutable project.
 
-## The build folder
+## The Build Folder
 
 The build folder is where:
 
@@ -136,7 +136,7 @@ Now let's take a look at the build/executables/MyExecutable folder. It contains 
 - *UseMyExecutable.cmake* and *MyExecutableConfig.cmake*. These files follow a CMake standard about how a CMake project makes itself available to other projects (see the CMake documentation).
 - *MyExecutable.sln* (the solution file for Visual Studio) or Makefile (on Linux)
 
-## Root folders
+## Root Folders
 
 The CSnake file that we have created for MyExecutable looks nice and compact, but it leaves one problem unaddressed: how will Python resolve the call to `from csnMyLibrary import myLibrary`? We have solved this problem by adding a so-called __Root Folder__ to the PYTHONPATH. A Root Folder is a folder that CSnake uses to find CSnake files. If we add more projects to our solution, we could add more Root Folders, but there is a better option, which is shown below:
 

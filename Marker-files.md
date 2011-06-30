@@ -11,13 +11,13 @@ This Marker File lists a number of Root Folders that are needed for configuring 
 	RootFolder0=.
 	RootFolder1=ThirdParty
 
-In this example, there are two Root Folders, specified relative to the path that contains the Marker File. For example, if the path to the Marker File is *D:/CSnake/examples/rootFolders.csnake*, then the locations of the Root Folders are *D:/CSnake/examples* and *D:/CSnake/examples/ThirdParty*. 
+In this example, there are two Root Folders, specified relative to the path that contains the Marker File. In the above example, if the path to the Marker File is *D:/CSnake/examples/rootFolders.csnake*, then the locations of the Root Folders are *D:/CSnake/examples* and *D:/CSnake/examples/ThirdParty*. 
 
 When a user loads one of the CSnake Files from your source tree into CSnakeGUI, the gui will search the parent folders of the CSnake File for Marker Files (e.g. it will search in *D:/CSnake/examples/MyExecutable*, then in *D:/CSnake/examples*, then in *D:/CSnake* and finally in *D:/*). When it finds a *rootFolders.csnake* Marker File, it will read the contained Root Folders and propose to add them to the Context.
 
 ## The thirdPartyRootFolder.csnake Marker File
 
-This Marker File tells CSnakeGUI that the folder should be treated as a Third Party Root Folder. When a CSnakeGUI user adds a Root Folder to the Context, the gui will look for the *thirdPartyRootFolder.csnake* Marker File and - if it finds one - will add the folder to the Third Party Root Folders. Inside this Marker File, you can place the following fields (this is optional, you can leave the file empty if you want):
+A folder containing this Marker File is treated as a Third Party Root Folder by CSnakeGUI. When a CSnakeGUI user adds a Root Folder to the Context, the gui will look for the *thirdPartyRootFolder.csnake* Marker File and - if it finds one - will add the folder to the Third Party Root Folders. Inside this Marker File, you can place the following fields (this is optional, you can leave the file empty if you want):
 
 	[Info]
 	NrOfProjects=10

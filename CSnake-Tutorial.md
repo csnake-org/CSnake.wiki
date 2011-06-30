@@ -165,7 +165,7 @@ The commands to generate MyExecutable now are:
     cd D:\CSnake\examples\MyExecutable
     python generateMyExecutable.py
 
-In this approach, we only need the Root Folder *D:\CSnake\examples*; we can add more projects to csnExamples.py without needing more Root Folders. Note that the call to `myExecutable.AddProjects([myLibrary])` now passes the csnExamples.myLibrary *function* instead of the csnMyLibrary.myLibrary *instance*. This works because CSnake allows you to substitute a Project instance with a function that returns a Project.
+In this approach, we only need one extra Root Folder: *D:\CSnake\examples*; we can add more projects to csnExamples.py without needing more Root Folders. Note that the call to `myExecutable.AddProjects([myLibrary])` now passes the csnExamples.myLibrary *function* instead of the csnMyLibrary.myLibrary *instance*. This works because CSnake allows you to substitute a Project instance with a function that returns a Project.
 
 ### Root Folders inside the Context
 

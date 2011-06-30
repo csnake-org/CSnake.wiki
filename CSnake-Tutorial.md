@@ -92,6 +92,7 @@ The following example shows a CSnake project that depends on MyLibrary
 
 Below we show the commands to generate MyExecutable using the generateMyExecutable.py script (which is similar to generateMyLibrary.py). Note that we need to expand the PYTHONPATH so that csnMyLibrary will be found. Clearly, this does not scale well, and we will present a better way later, but for the moment, we will continue like this:
 
+    REM export PYTHONPATH=~/CSnake/src:~/CSnake/examples/MyLibrary
     set PYTHONPATH=D:\CSnake\src;D:\CSnake\examples\MyLibrary
     cd D:\CSnake\examples\MyExecutable
     python generateMyExecutable.py

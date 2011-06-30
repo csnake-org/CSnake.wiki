@@ -67,9 +67,14 @@ The following script will produce the CMake files for building the MyLibrary exa
 
 To run this script on the command line, use these commands (change the path to CSnake according to your local installation):
 
-    REM On linux, use the 'export' command instead of the 'set' command
     set PYTHONPATH=D:\CSnake\src
     cd D:\CSnake\examples\MyLibrary
+    python generateMyLibrary.py
+
+Or, on Linux
+
+    export PYTHONPATH=~/CSnake/src
+    cd ~/CSnake/examples/MyLibrary
     python generateMyLibrary.py
 
 This script sets up a so-called __Context__, calls the myLibrary function, and passes the result of this function to a __Generator__. A Context contains the *computer specific* settings that you want CSnake to use. On different computers, you may use a different output folder and a different compiler. Also, the paths that CSnake uses (notably to cmake and to python) will vary on different computers. All this information is stored in a Context. 
@@ -92,9 +97,14 @@ The following example shows a CSnake project that depends on MyLibrary
 
 Below we show the commands to generate MyExecutable using the generateMyExecutable.py script (which is similar to generateMyLibrary.py). Note that we need to expand the PYTHONPATH so that csnMyLibrary will be found. Clearly, this does not scale well, and we will present a better way later, but for the moment, we will continue like this:
 
-    REM export PYTHONPATH=~/CSnake/src:~/CSnake/examples/MyLibrary
     set PYTHONPATH=D:\CSnake\src;D:\CSnake\examples\MyLibrary
     cd D:\CSnake\examples\MyExecutable
+    python generateMyExecutable.py
+
+On Linux this would be
+
+    export PYTHONPATH=~/CSnake/src:~/CSnake/examples/MyLibrary
+    cd ~/CSnake/examples/MyExecutable
     python generateMyExecutable.py
 
 The build folder (*examples\MyExecutable\build*) now contains the CMake files for MyLibrary and MyExecutable. In the next section we will examine the build folder in greater detail, and actually build the MyExecutable project.
@@ -114,12 +124,17 @@ CSnake puts library and executable files in separate subfolders of the build fol
     cd D:\CSnake\examples\MyExecutable\build\executables\MyExecutable
     cmake -G "Visual Studio 10"
 
+Or on Linux
+
+    cd ~/CSnake/examples/MyExecutable/build/executables/MyExecutable
+    cmake -G "Unix Makefiles"
+
 Now let's take a look at the build/executables/MyExecutable folder. It contains the following files:
 
 - *projectStructure.xml*, showing the target project and its related projects in a dependency tree,
 - *projectData.json*, showing all the information that CSnake collected for the target project and its dependency projects,
 - *UseMyExecutable.cmake* and *MyExecutableConfig.cmake*. These files follow a CMake standard about how a CMake project makes itself available to other projects (see the CMake documentation).
-- *MyExecutable.sln*, the solution file for Visual Studio
+- *MyExecutable.sln* (the solution file for Visual Studio) or Makefile (on Linux)
 
 ## Root folders
 

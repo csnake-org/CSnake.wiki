@@ -1,4 +1,4 @@
-We suppose that you have already configured and built third parties. If not, see [[How to build third party libraries]].
+We suppose that you have already configured and built the third party libraries. If not, see [[How to build third party libraries]].
 
 * Check that in the [[Select Projects Tab]] only the Projects you want to compile are selected,
 * Press `Create CMake and run CMake` from the [[Action Buttons]]: this will create build configuration files for your project (creates the CMake files and calls _configure_ and _generate_ in CMake),

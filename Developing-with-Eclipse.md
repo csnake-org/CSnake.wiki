@@ -1,4 +1,4 @@
-We recommend using Eclipse to develop CSnake. Eclipse has plugins for python development (PyDev) that ease the code writing. There is also a plugin for Git integration (EGit). Eclipse project settings are available from the source root folder. Before starting, please verify that you have all the prerequisites (see 'Run from source' on the [[Install And Run]] page).
+We recommend using Eclipse to develop CSnake. Eclipse has plugins for python development (PyDev) that ease the code writing. There is also a plugin for Git integration (EGit). Eclipse project settings are available from the source root folder. Before starting, please verify that you have all the prerequisites (see 'Run from source' on the [[Install And Run]] page). This set up was verified with Eclipse 3.6 (Helios).
 
 # Eclipse set up
 

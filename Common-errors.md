@@ -9,6 +9,10 @@ Here are common errors that could happen when using CSnake.
 
 CSnake creates some pre build rules to run CxxTests to create the test runner and suites that group tests together. It is possible that python was not found, either because it was not specified in the [[Options Tab]] or because the path is wrong.
 
+`The C compiler "cl" is not able to compile a simple test program.`
+
+One first option could be that you do not have the compiler that was set during the configuration, for example you chose a 64bits configuration but only have a compiler that can handle 32bits. This error is typical with Microsoft Visual Studio 9 2008 where the 64bits version of the compiler is not installed by default (see http://www.viva64.com/en/k/0006/).
+
 ---
 Back to the [[User Guide]].
 

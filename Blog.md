@@ -1,3 +1,10 @@
+## CSnake v2.4.4
+Before going on holidays, do not forget to put this new version of CSnake in your luggage! A 'New' menu item, a faster install files and a select project tree are the main changes on top of bug fixes. Beware it does not protect from sun burns.
+
+It is available from the from [[downloads|https://github.com/csnake-org/CSnake/downloads]]. Regarding sources, I created the v2_4_4 tag. More details regarding the changes can be found in the readme.txt file or at [[issues|https://github.com/csnake-org/CSnake/issues?milestone=4&state=closed]].
+
+_Posted by Yves on 15/07/2011._
+
 ## CSnake v2.4.3
 
 Following the move of CSnake to Git, here comes its new release. It contains improvements like a list of last opened contexts and should fix the hanging progress bar (#12).

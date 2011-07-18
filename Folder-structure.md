@@ -3,14 +3,14 @@ This is the typical folder structure that CSnake supports.
 ## Modules
 A module folder should at least have the following directory structure (for a module name Sample):
 
- * `applications`: executable code from the library, where to put your 'main's (WARNING: applications name should not contain more that 60 chars. Using default csnake settings, for a {{{MyLib}}} lib and an application called {{{MyAppName}}}, the final application name will be {{{MyLibApplications_MyAppName}}})
+ * `applications`: executable code from the library, where to put your 'main's (WARNING: applications name should not contain more that 60 chars. Using default csnake settings, for a `MyLib` lib and an application called `MyAppName`, the final application name will be `MyLibApplications_MyAppName`)
  * `libmodules` (or src): where to put your code
  * `tests`: where to put your test code
  * `csnSample.py`: CSnake configuration file
  * `csnSampleApps.py`: CSnake configuration file for applications
  * `__init__.py`: python locator file
 
-The `libmodules` directory contains the source code for the module (divided in conceptually different sub-modules depending on their functionality). The `applications` directory contains subfolders with source files implementing applications and demos (each source file implements a separate demo or application executable). An application is a fast and simple way to present the module's functionality to a user. The `applications` directory is optional and may be removed if this is desired.
+The `libmodules` directory contains the source code for the module (divided in conceptually different sub-modules depending on their functionality). The `applications` directory contains subfolders with source files implementing applications and demos (each source file implements a separate demo or application executable). An application is a fast and simple way to present the module's functionality to a user as a command line program. The `applications` directory is optional and may be removed if this is desired.
 
 ## ThirdParty
 The thirdParty directory contains code for third party libraries. Third party code is code that comes from a third party and that is not expected to be modified. Special CMake files (called wrappers) that allow CMake to build the third party code in the same way as the libraries is necessary. The Third Party directory has the following structure (for a 'Sample' project):

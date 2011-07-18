@@ -3,7 +3,7 @@ This is the typical folder structure that CSnake supports.
 ## Modules
 A module folder should at least have the following directory structure (for a module name Sample):
 
- * `applications`: executable code from the library, where to put your 'main's (WARNING: applications name should not contain more that 60 chars. Using default csnake settings, for a `MyLib` lib and an application called `MyAppName`, the final application name will be `MyLibApplications_MyAppName`)
+ * `applications`: executable code from the library, where to put your 'main's (WARNING: applications name should not contain more that 60 chars). Using default csnake settings, for a _MyLib_ lib and an application called _MyAppName_, the final application name will be _MyLibApplications_MyAppName_)
  * `libmodules` (or src): where to put your code
  * `tests`: where to put your test code
  * `csnSample.py`: CSnake configuration file

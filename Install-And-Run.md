@@ -5,6 +5,7 @@ In order to run CSnake you will need to have installed:
 
 * [[Python|http://www.python.org]] (version **2.6** or 2.7)
 * [[CMake|http://www.cmake.org]] (version **2.8**)
+* A compiler (supposing that you want to use CSnake to configure some code!): CSnake mainly supports Microsoft Visual Studio and Unix Makefiles.
 
 # Installer
 CSnake is available as an installer for Windows. You can download the installer from the [[downloads|https://github.com/csnake-org/CSnake/downloads]] page, double click on it and follow the instructions. This will install CSnake on your machine. You can then run it from the start menu.

@@ -11,7 +11,9 @@ CSnake creates some pre build rules to run CxxTests to create the test runner an
 
 `The C compiler "cl" is not able to compile a simple test program.`
 
-One first option could be that you do not have the compiler that was set during the configuration, for example you chose a 64bits configuration but only have a compiler that can handle 32bits. This error is typical with Microsoft Visual Studio 9 2008 where the 64bits version of the compiler is not installed by default (see http://www.viva64.com/en/k/0006/). If this does not work, it is maybe a problem of permissions, most probably on Microsoft Windows Vista or 7, and for this I do not have a good answer...
+One first option could be that you do not have the compiler that was set during the configuration, for example you chose a 64bits configuration but only have a compiler that can handle 32bits. This error is typical with Microsoft Visual Studio 9 2008 where the 64bits version of the compiler is not installed by default (see http://www.viva64.com/en/k/0006/). In this case, you need to go to the `Uninstall or Change a program` Windows panel, select Microsoft Visual Studio, click on `Uninstall/Change`, click `Next` once Visual Studio has loaded its stuff and choose `Add or Remove Features`. You can now tick the 64bits tickbox.
+
+If this does not work, it is maybe a problem of permissions, most probably on Microsoft Windows Vista or 7, and for this I do not have a good answer...
 
 ---
 Back to the [[User Guide]].

@@ -1,3 +1,6 @@
+## CSnake API
+With version 2.5 we will introduce the CSnake API in order to normalise the usage of CSnake internals when configuring your project. The methods of the API will be basically those of the csnCilab.py file. Some, too specific for CSnake, will be moved out. Untill version 3.0, both the old and new API will be provided. Only after 3.0 will we only support the official API. To see the progress, please check issues [[#41|https://github.com/csnake-org/CSnake/issues/41]] for the introduction of the API and [[#48|https://github.com/csnake-org/CSnake/issues/48]] for the end of the support of the old API.
+
 ## Some ideas to improve CSnake
 
  * Integrate the StartNewModule tool in CSnake. This tools helps configure folders and default files for typical library/GIMIAS plugin development (can be found [[here|http://sourceforge.net/projects/gimias/files/GIMIAS%20v1.3.0/Developer/]]),

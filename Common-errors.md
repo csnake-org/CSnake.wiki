@@ -1,7 +1,8 @@
 Here are common errors that could happen when using CSnake.
 
 ## In CSnake
-...
+`... AttributeError: 'GenericProject' object has no attribute 'AddProperties'`
+The 'AddProperties' method was introduced in the CSnake 2.4.4 so if you are having this error it is because you are trying to configure code using it with a version of CSnake that does not support it. Please update CSnake.
 
 ## In Microsoft Visual Studio
 

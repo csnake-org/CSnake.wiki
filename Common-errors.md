@@ -9,6 +9,8 @@ The 'AddProperties' method was introduced in the CSnake 2.4.4 so if you are havi
 
 `A tool returned an error code: "Performing Pre-Build Event..."`
 
+Or `A tool returned an error code from "Running rule Create test runner"`
+
 CSnake creates some pre build rules to run CxxTests to create the test runner and suites that group tests together. It is possible that python was not found, either because it was not specified in the [[Options Tab]] or because the path is wrong.
 
 `The C compiler "cl" is not able to compile a simple test program.`

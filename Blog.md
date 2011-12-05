@@ -4,7 +4,7 @@ Finally, here is version 2.5 of CSnake! This version introduces the CSnake API. 
 
 It is available from the from [[downloads|https://github.com/csnake-org/CSnake/downloads]]. Regarding sources, I created the v2_5_0 tag. More details regarding the changes can be found in the readme.txt file or at [[issues|https://github.com/csnake-org/CSnake/issues?milestone=5&state=closed]].
 
-_Posted by Yves on 15/07/2011._
+_Posted by Yves on 05/12/2011._
 
 ## CSnake v2.4.4
 

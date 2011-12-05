@@ -1,4 +1,13 @@
+## CSnake v2.5.0
+
+Finally, here is version 2.5 of CSnake! This version introduces the CSnake API. Aimed at programmers that configure their projects using CSnake, we will be more careful to keep compatibility with different versions (following the http://semver.org/ guidelines). Access to the old 'not really' API is still possible but strongly not advised. We plan on removing this access in CSnake version 3.0.
+
+It is available from the from [[downloads|https://github.com/csnake-org/CSnake/downloads]]. Regarding sources, I created the v2_5_0 tag. More details regarding the changes can be found in the readme.txt file or at [[issues|https://github.com/csnake-org/CSnake/issues?milestone=5&state=closed]].
+
+_Posted by Yves on 15/07/2011._
+
 ## CSnake v2.4.4
+
 Before going on holidays, do not forget to put this new version of CSnake in your luggage! A 'New' menu item, a faster install files and a select project tree are the main changes on top of bug fixes. Beware it does not protect from sun burns.
 
 It is available from the from [[downloads|https://github.com/csnake-org/CSnake/downloads]]. Regarding sources, I created the v2_4_4 tag. More details regarding the changes can be found in the readme.txt file or at [[issues|https://github.com/csnake-org/CSnake/issues?milestone=4&state=closed]].

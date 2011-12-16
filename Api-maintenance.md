@@ -60,3 +60,5 @@ file) in every version of the API stays the same as before the change.
 - Within this module it is allowed to access private members of other (unrelated) and superclasses. This avoids the
   before mentioned (bad) call of "virtual" functions and avoids exposing internal details to the CSnake file
 
+---
+Back to the [[Developer Guide]].

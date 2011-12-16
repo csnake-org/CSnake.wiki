@@ -11,12 +11,9 @@ internals to the user? Will refactoring be equally simple after adding the funct
 stuff?
 
 Implementation summary:
-- Older versions: Warning + Functionality (Add a method to API*Base that gives a warning and class (statically) the
-                  implementation in the subclass. Check if that static call is possible: The method of the subclass
-                  may rely on new class members that your base class doesn't have.)
-- Newer versions: Functionality (override the above defined new method in a new subclass and implement the
-                  functionality there)
 
+* Older versions: Warning + Functionality (Add a method to API*Base that gives a warning and class (statically) the implementation in the subclass. Check if that static call is possible: The method of the subclass may rely on new class members that your base class doesn't have.)
+* Newer versions: Functionality (override the above defined new method in a new subclass and implement the functionality there)
 
 ## Changing functionality
 
@@ -24,9 +21,9 @@ If you want to change the behaviour of a function, keep both versions of the fun
 other depending on the API version. No warnings are necessary.
 
 Implementation summary:
-- Older versions: Old Functionality (already implemented in old class versions, no need to touch it)
-- Newer versions: New Functionality (override method in a new subclass)
 
+* Older versions: Old Functionality (already implemented in old class versions, no need to touch it)
+* Newer versions: New Functionality (override method in a new subclass)
 
 ## Removing functionality
 
@@ -39,25 +36,24 @@ user should stop using the functionality, if he has the possibility to do so) an
 to use the function in newer versions (so in those versions it's actually removed).
 
 Implementation summary
-- Older versions: Functionality + Warning (add the warning to the method implementation in all old versions)
-- Newer versions: Exception (override method in a new subclass: throw exception)
 
+* Older versions: Functionality + Warning (add the warning to the method implementation in all old versions)
+* Newer versions: Exception (override method in a new subclass: throw exception)
 
 ## Adapting the API to changes in the CSnake core
 
 Adapt (all versions of) the API implementation so that the functionality (seen from the point of view of the CSnake
 file) in every version of the API stays the same as before the change.
 
-
 ## General Hints
 
-- Extend/modify/remove functionality creating new subclasses of the latest versions of the classes.
-- Only modify older versions of classes, if that is necessary to keep its original functionality (see "Adapting the
+* Extend/modify/remove functionality creating new subclasses of the latest versions of the classes.
+* Only modify older versions of classes, if that is necessary to keep its original functionality (see "Adapting the
   API to changes [...]") or to add a warning, if a function will be removed in future API versions (and is therefore
   probably harmful).
-- Avoid calling public (and therefore in C++ terminology "virtual") functions, they will likely be overridden in the
+* Avoid calling public (and therefore in C++ terminology "virtual") functions, they will likely be overridden in the
   future, so you can't rely on their exact behavior.
-- Within this module it is allowed to access private members of other (unrelated) and superclasses. This avoids the
+* Within this module it is allowed to access private members of other (unrelated) and superclasses. This avoids the
   before mentioned (bad) call of "virtual" functions and avoids exposing internal details to the CSnake file
 
 ---

@@ -5,3 +5,7 @@ This developer guide contains information to help developing CSnake.
 * [[Generate Ssh Key]]: how to generate a SSH key to access the CSnake code.
 
 If you are looking for information on the usage of the CSnake API, please refer to the doxygen documentation of the code that can be found in the doc folder of the sources or in the compiled version via the Help > Help menu of the Menus.
+
+# Standards
+ * Python coding style: [[PEP 8|http://www.python.org/dev/peps/pep-0008/]]
+ * Semantic Versioning: http://semver.org/

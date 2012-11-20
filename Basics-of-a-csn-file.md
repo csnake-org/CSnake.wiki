@@ -1,4 +1,4 @@
-Here are a few examples of CSnake configuration files. These files are used by CSnake to define modules such as libraries, third parties and command line applications. It tell it where are the source files of the module, what are its dependencies and extra compilation flags for example. The inline comments should be enough to roughly understand the purpose of each line. For more details, please refer to the code documentation bundled with the CSnake release packages.
+Here are a few examples of CSnake configuration files. These files are used by CSnake to define modules such as libraries, third parties and command line applications. It tell it where are the source files of the module, what are its dependencies and extra compilation flags for example. The inline comments should be enough to roughly understand the purpose of each line. For more details, please refer to the code documentation bundled with the CSnake release packages. To ease the creation of these csn files, we created a python helper tool called [StartNewModule](https://github.com/csnake-org/StartNewModule).
 
 ## Third Party
 Here is an example configuration of the famous ITK.

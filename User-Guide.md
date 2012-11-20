@@ -22,5 +22,8 @@ Here are a few HowTos showing CSnake in action:
 * [[How to build only your project]],
 * [[How to run from command line]].
 
+## Anatomy of csn files
+This page describes the [[Basics of a csn file]] in order to be able to edit the CSnake configuration files.
+
 ## Errors
 This page lists the [[Common Errors]] that could, _maybe_, _in very few cases_ happen...

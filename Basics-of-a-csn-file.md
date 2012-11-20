@@ -61,14 +61,14 @@ api = GetAPI("2.5.0")
 # Uses the API to load the third party from a 'thirdParty' folder (defined in the GUI)
 # Here 'thirdParty/ITK-3.20/csnITK.py'
 def itk():
-    return api.LoadThirdPartyModule('ITK-3.20', 'csnITK').itk
+  return api.LoadThirdPartyModule('ITK-3.20', 'csnITK').itk
 
 # Definition of the MyLib library instance
 # Load the library from a 'src' folder  (defined in the GUI)
 # Here 'src/cilabModules/MyLib/csnMyLib.py'
 def myLib():
-    import cilabModules.MyLib.csnMyLib
-    return cilabModules.MyLib.csnMyLib.myLib
+  import cilabModules.MyLib.csnMyLib
+  return cilabModules.MyLib.csnMyLib.myLib
 ```
 
 ---

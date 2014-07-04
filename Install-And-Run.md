@@ -7,8 +7,15 @@ In order to run CSnake you will need to have installed:
 * [CMake](http://www.cmake.org) version **2.8** ([download](http://www.cmake.org/cmake/resources/software.html))
 * A compiler (supposing that you want to use CSnake to configure some code!): CSnake mainly supports Microsoft Visual Studio and Unix Makefiles.
 
-# Installer
-CSnake is available as an installer for Windows. You can download the installer from the [releases](https://github.com/csnake-org/CSnake/releases) page, double click on it and follow the instructions. This will install CSnake on your machine. You can then run it from the start menu.
+# Windows
+A Microsoft Windows installer for CSnake is available. You can download it from the [releases](https://github.com/csnake-org/CSnake/releases) page, double click on it and follow the instructions. This will install CSnake on your machine. You can then run it from the start menu.
+
+A 'CSnake' shortcut should be available in the 'start' menu. Otherwise, locate the installation folder and run the 'csnGUI.exe' file.
+
+An 'Uninstall CSnake' shortcut should be available in the 'start' menu. Otherwise, 
+locate the installation folder and run the 'uninstall.exe' file.
+
+Local information is stored in the user's folder under '.csnake'.
 
 # Run from source
 To modify and run CSnake from source, we recommend using Eclipse (see [[Developing with Eclipse]]).

@@ -1,11 +1,11 @@
-We recommend using Eclipse to develop CSnake. Eclipse has plugins for python development (PyDev) that ease the code writing. There is also a plugin for Git integration (EGit). Eclipse project settings are available from the source root folder. Before starting, please verify that you have all the prerequisites (see 'Run from source' on the [[Install And Run]] page). This set up was verified with Eclipse 3.6 (Helios) and 3.7 (Indigo).
+We recommend using Eclipse to develop CSnake. Eclipse has plugins for python development (PyDev) that ease the code writing. It also provides Git integration (EGit). Eclipse project settings are available from the source root folder. Before starting, please verify that you have all the prerequisites (see 'Run from source' on the [[Install And Run]] page). 
 
 # Eclipse set up
 
 * First download Eclipse Classic from [[http://www.eclipse.org/downloads/]],
 * Install the [[PyDev|http://pydev.org/]] extensions by typing [[http://pydev.org/updates]] in the `Help > Install New Software...` (selecting only `PyDev for Eclipse` is sufficient),
 * Load your python interpreter in the preferences (search for python), the `Auto Config` usually works fine for me,
-* Install the [[EGit|http://www.eclipse.org/egit]] extensions by typing [[http://download.eclipse.org/egit/updates]] in the `Help > Install New Software...` (selecting only `Eclipse EGit` is sufficient),
+* For Eclipse versions prior to Kepler (4.3), install the [[EGit|http://www.eclipse.org/egit]] extensions by typing [[http://download.eclipse.org/egit/updates]] in the `Help > Install New Software...` (selecting only `Eclipse EGit` is sufficient),
 
 # Download the code
 

@@ -6,4 +6,6 @@ It was initially developed by the (ex) Center for Computational Imaging & Simula
 * [[Install And Run]]: information on how to install, prerequisites and how to run CSnake,
 * [[User Guide]]: user guide of CSnake containing GUI description and HowTos,
 * [[Developer Guide]]: developer guide to create project configurations,
-* Others: [[Blog]] (latest news) and [[Roadmap]].
+* [[Blog]]: latest news,
+* [[Changelog]]: list of changes,
+* [[Roadmap]].

@@ -26,4 +26,4 @@ When first run, CSnake will create a `.csnake` folder in the user folder. This f
 
 # Note
 To run from source, check out the [[Developer setup]].
-wxPython (used for development) blocks us using a version of python superior to 2.7 and does not seem to anticipate the update for now (see http://wiki.wxpython.org/TentativeRoadmap).
+wxPython (used for development) blocks us from using a version of python superior to 2.7 and does not seem to anticipate the update for now (see http://wiki.wxpython.org/TentativeRoadmap).

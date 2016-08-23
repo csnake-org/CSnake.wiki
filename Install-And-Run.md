@@ -17,17 +17,6 @@ locate the installation folder and run the 'uninstall.exe' file.
 
 Local information is stored in the user's folder under '.csnake'.
 
-# Run from source
-To modify and run CSnake from source, we recommend using Eclipse (see [[Developing with Eclipse]]).
-
-1. Install the prerequisites listed above and [[wxPython|http://www.wxpython.org]] version **2.8** (download [2.8.12.1-win64](http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-win64-unicode-2.8.12.1-py27.exe/download) or [2.8.12.1-win32](http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-win32-unicode-2.8.12.1-py27.exe/download))
-1. Either:
-   * Checkout the CSnake repository using a Git client,
-   * Download the zip file from the [[downloads|https://github.com/csnake-org/CSnake/downloads]] page.
-1. Execute the application from the location where the repository was checkout out in the directory `src` by:
-   * typing the following command line:  `python csnGUI.py`,
-   * double click on the `csnGUI.py` file from the file explorer on Microsoft Windows.
-
 # Extra files
 When first run, CSnake will create a `.csnake` folder in the user folder. This folder contains:
 
@@ -36,4 +25,5 @@ When first run, CSnake will create a `.csnake` folder in the user folder. This f
 * `errors.txt`: the errors created by external tools like when launching CMake.
 
 # Note
-wxPython blocks us using a version of python superior to 2.7 and does not seem to anticipate the update for now (see http://wiki.wxpython.org/TentativeRoadmap).
+To run from source, check out the [[Developer setup]].
+wxPython (used for development) blocks us using a version of python superior to 2.7 and does not seem to anticipate the update for now (see http://wiki.wxpython.org/TentativeRoadmap).

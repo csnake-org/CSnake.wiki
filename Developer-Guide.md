@@ -3,7 +3,8 @@ This developer guide contains information to help developing CSnake. If you are 
 * [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop CSnake,
 * [[Developer setup]]: how to create an installer for CSnake,
 * [[Generate Ssh Key]]: how to generate a SSH key to access the CSnake code,
-* [[API Maintenance]]: rules for API maintenance.
+* [[API Maintenance]]: rules for API maintenance,
+* [[Marker Files]]: how python and csnake find their way in directories.
 
 ## Standards
  * Python coding style: [[PEP 8|http://www.python.org/dev/peps/pep-0008/]]

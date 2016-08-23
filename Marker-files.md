@@ -25,3 +25,6 @@ A folder containing this Marker File is treated as a Third Party Root Folder by 
 	SolutionName=ExampleThirdParty.sln
 
 CSnakeGUI will use the NrOfProjects and ProgressMarker fields to show a progress bar when configuring the source code in the third party folder. In this example, it will assume that the CMakeLists.txt inside the Third Party Root Folder will configure 10 projects, and that a text starting with "-- Processing" is printed by CMake before each project. Finally, CSnakeGUI uses the SolutionName field to know which solution file to open when you press the 'Open Third Party Solution' button. __It is strongly recommended to place a thirdPartyRootFolder.csnake Marker File in your Third Party Root Folders__.
+
+---
+Back to the [[Developer Guide]].

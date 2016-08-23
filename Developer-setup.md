@@ -9,10 +9,10 @@ To modify and run CSnake from source, we recommend using Eclipse (see [[Developi
    * typing the following command line: `python csnGUI.py`,
    * double click on the `csnGUI.py` file from the file explorer on Microsoft Windows.
 
-# Documentation creation
+# Documentation
 The documentation is generated using [[Doxygen|https://www.stack.nl/~dimitri/doxygen/]]. Just run doxygen with the `doc/Doxyfile.doxy` file to create the html help.
 
-# Installer creation
+# Installer
 In order to create a Microsoft Windows CSnake installer, we first need to create an executable. For this we use [[py2exe|http://www.py2exe.org/]] (WARNING: can only be installed if the path to python does not contain spaces...). The script relies on the documentation to have been created first (see previous step). Now you can either use the bat file `build/createWindowsExecutable.bat` or run directly: `python ../src/setup.py py2exe`.
 
 The installer is created using [[NSIS|http://nsis.sourceforge.net/Main_Page]]. A configuration is saved in `build/csnake.nsi`. 

@@ -3,8 +3,8 @@ These are instructions to install and run the CSnake tool.
 # Prerequisites
 In order to run CSnake you will need to have installed:
 
-* [Python](http://www.python.org) version **2.7** (download [2.7.6](http://www.python.org/download/releases/2.7.6/))
-* [CMake](http://www.cmake.org) version **2.8** ([download](http://www.cmake.org/cmake/resources/software.html))
+* [Python](https://www.python.org) version **2.7** (download [2.7.6](https://www.python.org/download/releases/2.7.6/))
+* [CMake](https://www.cmake.org) version **2.8** ([download](https://www.cmake.org/cmake/resources/software.html))
 * A compiler (supposing that you want to use CSnake to configure some code!): CSnake mainly supports Microsoft Visual Studio and Unix Makefiles.
 
 # Windows
@@ -26,4 +26,5 @@ When first run, CSnake will create a `.csnake` folder in the user folder. This f
 
 # Note
 To run from source, check out the [[Developer setup]].
-wxPython (used for development) blocks us from using a version of python superior to 2.7 and does not seem to anticipate the update for now (see http://wiki.wxpython.org/TentativeRoadmap).
+
+wxPython (used for development) blocks us from using a version of python superior to 2.7 and does not seem to anticipate the update for now (see [wxpython TentativeRoadmap](https://wiki.wxpython.org/TentativeRoadmap) and [ProjectPhoenix/Python2to3Issues](https://wiki.wxpython.org/ProjectPhoenix/Python2to3Issues)) [as of 01/01/2016].

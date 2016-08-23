@@ -25,6 +25,6 @@ When first run, CSnake will create a `.csnake` folder in the user folder. This f
 * `errors.txt`: the errors created by external tools like when launching CMake.
 
 # Note
-To run from source, check out the [[Developer setup]].
+To run from source, check out the [[Developer steps]].
 
 wxPython (used for development) blocks us from using a version of python superior to 2.7 and does not seem to anticipate the update for now (see [wxpython TentativeRoadmap](https://wiki.wxpython.org/TentativeRoadmap) and [ProjectPhoenix/Python2to3Issues](https://wiki.wxpython.org/ProjectPhoenix/Python2to3Issues)) [as of 01/01/2016].
